@@ -1,4 +1,4 @@
-ARG BUILD_FROM=ghcr.io/hassio-addons/debian-base:9.5.2
+ARG BUILD_FROM=ghcr.io/hassio-addons/debian-base:9.6.0
 # hadolint ignore=DL3006
 FROM ${BUILD_FROM}
 
@@ -32,14 +32,14 @@ RUN \
         libfreetype6=2.13.3+dfsg-1+deb13u2 \
         libjpeg62-turbo-dev=1:2.1.5-4 \
         libjpeg62-turbo=1:2.1.5-4 \
-        libmariadb-dev=1:11.8.9+ds-0+deb13u1 \
-        libmariadb3=1:11.8.9+ds-0+deb13u1 \
+        libmariadb-dev=1:11.8.10+ds-0+deb13u1 \
+        libmariadb3=1:11.8.10+ds-0+deb13u1 \
         libnginx-mod-http-lua=1:0.10.28-2 \
         libpng-dev=1.6.48-1+deb13u6 \
         libpng16-16t64=1.6.48-1+deb13u6 \
         libpq-dev=17.12-0+deb13u1 \
         libpq5=17.12-0+deb13u1 \
-        libssl-dev=3.5.9-1~deb13u1 \
+        libssl-dev=3.5.10-1~deb13u1 \
         libtiff-dev=4.7.0-3+deb13u3 \
         libtiff6=4.7.0-3+deb13u3 \
         libxml2-dev=2.12.7+dfsg+really2.9.14-2.1+deb13u3 \
@@ -48,7 +48,7 @@ RUN \
         libxslt1.1=1.1.35-1.2+deb13u3 \
         libzmq3-dev=4.3.5-1+b3 \
         libzmq5=4.3.5-1+b3 \
-        nginx=1.26.3-3+deb13u10 \
+        nginx=1.26.3-3+deb13u12 \
         pandoc=3.1.11.1+ds-2 \
         pkg-config=1.8.1-4 \
         python3-dev=3.13.5-1 \
