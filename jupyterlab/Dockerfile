@@ -34,7 +34,6 @@ RUN \
         libjpeg62-turbo=1:2.1.5-4 \
         libmariadb-dev=1:11.8.10+ds-0+deb13u1 \
         libmariadb3=1:11.8.10+ds-0+deb13u1 \
-        libnginx-mod-http-lua=1:0.10.28-2 \
         libpng-dev=1.6.48-1+deb13u6 \
         libpng16-16t64=1.6.48-1+deb13u6 \
         libpq-dev=17.12-0+deb13u1 \
