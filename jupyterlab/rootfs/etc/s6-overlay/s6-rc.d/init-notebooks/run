@@ -13,17 +13,16 @@ if ! bashio::fs.directory_exists '/config/notebooks'; then
     git clone -b master --single-branch \
         https://github.com/home-assistant/home-assistant-notebooks.git \
         "${BOOKS}home-assistant" \
-            || bashio::exit.nok \
-                'Failed installing Home Assistant example notebooks'
+        || bashio::exit.nok \
+            'Failed installing Home Assistant example notebooks'
 
     git clone -b master --single-branch --depth 1 \
         https://github.com/bokeh/bokeh-notebooks.git \
         "${BOOKS}bokeh-examples" \
-            || bashio::exit.nok \
-                'Failed installing Bokeh example notebooks'
+        || bashio::exit.nok \
+            'Failed installing Bokeh example notebooks'
 else
-    if [ -z "$(git -C ${BOOKS}/home-assistant status --untracked-files=no --porcelain)" ];
-    then
+    if [ -z "$(git -C ${BOOKS}/home-assistant status --untracked-files=no --porcelain)" ]; then
         git -C "${BOOKS}home-assistant" pull
     else
         bashio::log.warning "Not updating Home Assistant notebook!"
@@ -31,8 +30,7 @@ else
             "You have made local changes, which we will not overwrite."
     fi
 
-    if [ -z "$(git -C ${BOOKS}/bokeh-examples status --untracked-files=no --porcelain)" ];
-    then
+    if [ -z "$(git -C ${BOOKS}/bokeh-examples status --untracked-files=no --porcelain)" ]; then
         git -C "${BOOKS}bokeh-examples" pull
     else
         bashio::log.warning "Not updating Bokeh examples notebook!"
