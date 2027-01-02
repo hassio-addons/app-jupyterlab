@@ -12,10 +12,10 @@ bashio::log.info 'Starting the Jupyter server...'
 # Find the matching Jupyter log level
 if bashio::config.exists 'log_level'; then
     case "$(bashio::string.lower "$(bashio::config 'log_level')")" in
-        all|trace|debug)
+        all | trace | debug)
             options+=(--log-level='DEBUG')
             ;;
-        info|notice)
+        info | notice)
             options+=(--log-level='INFO')
             ;;
         warning)
@@ -24,7 +24,7 @@ if bashio::config.exists 'log_level'; then
         error)
             options+=(--log-level='ERROR')
             ;;
-        fatal|off)
+        fatal | off)
             options+=(--log-level='CRITICAL')
             ;;
     esac
